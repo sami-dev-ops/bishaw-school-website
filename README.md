@@ -9,7 +9,7 @@ A responsive website for Bishaw W/Yohannes Secondary & Preparatory School in Bon
 - News and events
 - Photo gallery
 - Staff directory
-- Admin dashboard integration
+- Admin dashboard integration and school PORTAL 
 
 ## Technologies
 - HTML
